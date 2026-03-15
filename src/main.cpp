@@ -141,7 +141,7 @@ void loop() {
 
   // --- Alert Logic: NeoPixel & Buzzer ---
   static int brightness = 50;
-  static int delta = 8;
+  static int delta = 3; // Reduced from 8 for slower breathing
   brightness += delta;
   if(brightness >= 220 || brightness <= 40) delta = -delta;
 
